@@ -1,0 +1,4 @@
+#ifndef FFMPEGWARPER_H
+#define FFMPEGWARPER_H
+
+#endif // FFMPEGWARPER_H
